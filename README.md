@@ -12,12 +12,12 @@ This repository contains the Jupyter notebook **"Are the students getting droppe
 
 ## Methodology
 
-1. **Preprocessing:** Categorical features are one-hot encoded (`drop_first=True`), and numerical features are scaled using `StandardScaler`[cite: 2].
+1. **Preprocessing:** Categorical features are one-hot encoded (`drop_first=True`), and numerical features are scaled using `StandardScaler`.
 2. **Model Training & Cross-Validation:** Three classifiers are evaluated using 5-fold cross-validation:
    - **Logistic Regression**
    - **Decision Tree Classifier** (`max_depth=4`)
-   - **Random Forest Classifier** (`n_estimators=200`, `max_depth=None`, `max_features="sqrt"`)[cite: 2]
-3. **Evaluation Metrics:** Models are compared on training accuracy, test accuracy, and test **Macro F1** to account for class imbalance[cite: 2].
+   - **Random Forest Classifier** (`n_estimators=200`, `max_depth=None`, `max_features="sqrt"`)
+3. **Evaluation Metrics:** Models are compared on training accuracy, test accuracy, and test **Macro F1** to account for class imbalance.
 
 ## Results
 
@@ -25,7 +25,6 @@ This repository contains the Jupyter notebook **"Are the students getting droppe
 | :--- | :---: | :---: | :---: |
 | Logistic Regression | 0.8186 | 0.7541 | 0.6783 |
 | Decision Tree (`max_depth=4`) | 0.7495 | 0.7450 | 0.6399 |
-| Random Forest (`n_estimators=200`, `max_depth=None`, `max_features="sqrt"`) | 1.0000 | 0.7749 | 0.6827 |[cite: 2]
-
+| Random Forest (`n_estimators=200`, `max_depth=None`, `max_features="sqrt"`) | 1.0000 | 0.7749 | 0.6827 |
 
 
