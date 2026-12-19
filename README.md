@@ -6,9 +6,9 @@ This repository contains the Jupyter notebook **"Are the students getting droppe
 
 - **Records:** 4,424 student records
 - **Original Schema:** 37 columns (36 input features + 1 target column `Target`)
-- **Target Classes:** `Dropout`, `Enrolled`, `Graduate` (3-class classification)[cite: 2]
-- **Encoded Features:** 244 features after one-hot encoding (`drop_first=True`) across 18 categorical columns[cite: 2]
-- **Train / Test Split:** 75% / 25% stratified split (`3,318` training samples, `1,106` test samples)[cite: 2]
+- **Target Classes:** `Dropout`, `Enrolled`, `Graduate` (3-class classification)
+- **Encoded Features:** 244 features after one-hot encoding (`drop_first=True`) across 18 categorical columns
+- **Train / Test Split:** 75% / 25% stratified split (`3,318` training samples, `1,106` test samples)
 
 ## Methodology
 
